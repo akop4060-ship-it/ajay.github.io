@@ -1,6 +1,4 @@
-import pypandoc
-
-readme = """# Ajay
+Ajay
 
 **BCA Student | Aspiring Data Analyst**
 
