@@ -45,12 +45,4 @@ First year completed · Expected graduation: 2028
 *This README reflects the information provided in my resume. No unverified work experience, certifications, or project claims have been added.*
 """
 
-output_path = "/mnt/data/README.md"
-pypandoc.convert_text(
-    readme,
-    "md",
-    format="md",
-    outputfile=output_path,
-    extra_args=["--standalone"]
-)
-print(f"Created {output_path}")
+
